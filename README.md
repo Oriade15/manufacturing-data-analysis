@@ -4,7 +4,7 @@ This Project analyses manufacturing production data to evaluate machine efficien
 
 ## Dataset
 
-The [dataset](kaggle.com/datasets/agungpambudi/predict-manufacturing-downtime-performance-dataset/) for this project was sourced from [Kaggle](kaggle.com).
+The [dataset](https://kaggle.com/datasets/agungpambudi/predict-manufacturing-downtime-performance-dataset/) for this project was sourced from [Kaggle](https://kaggle.com).
 
 It contains data on productivity and downtime for a soda bottling line, detailing operator details, product information, start and end timestamps, and reasons for downtime for each production batch.
 
@@ -21,9 +21,21 @@ It contains data on productivity and downtime for a soda bottling line, detailin
 
 ## Key Insights
 
-- What is the effieciecny of the production line?
+- What is the effieciency of the production line?
 - Are there any operator with performance below expectations
 - What is/are the main causes of downtime?
 - Specific operators face challenges with certain types of operational errors
 
 ## Future Improvements
+
+## Setup
+
+Create and activate virtual environment
+```PowerShell
+python -m venv mda_env
+.\.venv\Scripts\Activate
+```
+Install requirements
+```PowerShell
+pip install -r 'requirements.txt'
+```
