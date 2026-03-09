@@ -21,7 +21,7 @@ It contains data on productivity and downtime for a soda bottling line, detailin
 
 ## Key Insights
 
-- What is the effieciency of the production line?
+- What is the efficiency of the production line?
 - Are there any operator with performance below expectations
 - What is/are the main causes of downtime?
 - Operators that face challenges with certain types of operational errors
