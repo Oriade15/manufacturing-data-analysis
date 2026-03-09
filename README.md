@@ -10,7 +10,7 @@ It contains data on productivity and downtime for a soda bottling line, detailin
 
 - `line-productivity.csv`: Details for each batch produced
 - `products.csv`: Details for each product
-- `line_downtime.csv`: Downtime in minutes by factor for each batch
+- `line-downtime.csv`: Downtime in minutes by factor for each batch
 - `downtime-factors.csv`: Details on each Downtime factor
 
 ## Tools Used:
@@ -24,7 +24,7 @@ It contains data on productivity and downtime for a soda bottling line, detailin
 - What is the effieciency of the production line?
 - Are there any operator with performance below expectations
 - What is/are the main causes of downtime?
-- Specific operators face challenges with certain types of operational errors
+- Operators that face challenges with certain types of operational errors
 
 ## Future Improvements
 
