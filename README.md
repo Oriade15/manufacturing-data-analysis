@@ -1,6 +1,6 @@
 # Manufacturing Data Analysis with Python
 
-This Project analyses manufacturing production data to evaluate machine efficiency, downtime factors and detect inefficient operators
+This project analyses manufacturing production data to evaluate production line efficiency, downtime factors and detect inefficient operators
 
 ## Dataset
 
