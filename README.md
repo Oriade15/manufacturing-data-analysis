@@ -1,6 +1,8 @@
 # Manufacturing Data Analysis with Python
 
-This project analyses manufacturing production data to evaluate production line efficiency, downtime factors and detect inefficient operators
+## Project Objective 
+
+The goal of this project is to analyse manufacturing production and downtime data from a soda bottling line in order to evaluate operational efficiency, identify production bottlenecks, and detect operator-related performance issues using Python.
 
 ## Dataset
 
@@ -26,8 +28,6 @@ It contains data on productivity and downtime for a soda bottling line, detailin
 - What is/are the main causes of downtime?
 - Do any specific operators face challenges with certain types of operational errors?
 
-## Future Improvements
-
 ## Setup
 
 Create and activate virtual environment
@@ -39,3 +39,34 @@ Install requirements
 ```PowerShell
 pip install -r 'requirements.txt'
 ```
+
+## Project Workflow
+
+1. Data loading and inspection 
+2. Data cleaning: datetime conversion 
+3. Efficiency calculation
+4. Operator performance analysis
+5. Downtime factor analysis
+6. Pareto bottleneck analysis
+7. Operator related downtime analysis
+8. Business recommendations
+
+## Key Findings
+
+- The production line operated at an average efficiency of 68%
+- Five downtime factors accounted for the majority of production losses
+- Certain operators consistently performed below average efficiency
+- Operator-related downtime contributed significantly to overall downtime
+
+### Operator Efficiency Comparison
+
+![Operator Efficiency](images/operator-efficiency.png)
+
+### Donwtime Pareto Analysis
+
+![Downtime Pareto](images/downtime-pareto.png)
+
+
+## Conclusion
+
+This project demonstrates how Python can be applied to manufacturing operations analysis for process optimisation, downtime reduction, and performance monitoring.
